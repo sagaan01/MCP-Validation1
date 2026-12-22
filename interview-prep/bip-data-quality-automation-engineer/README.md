@@ -31,6 +31,8 @@ python3 -m pytest examples/test_recon.py -q
 | `questions/*.md` | 1,104 questions, each with an answer, a real example, and a follow-up |
 | `examples/recon.py` | Count, amount, tolerance, duplicate surplus, merge class, reject tie-out |
 | `build_questions.py` | Regenerates the practice bank |
+| `BIP-Data-Quality-Automation-Engineer-Interview-Pack.docx` | The same pack as one Word document, topic by topic |
+| `build_docx.py` | Rebuilds the Word document |
 
 ## Question counts
 
