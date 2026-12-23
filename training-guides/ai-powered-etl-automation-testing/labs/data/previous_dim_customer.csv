@@ -1,0 +1,4 @@
+customer_sk,customer_id,full_name,email,country_name,status,signup_date,credit_limit,is_current,effective_start,effective_end
+900,C001,Ada Lovelace,ada.lovelace@example.com,India,ACTIVE,2024-01-15,800.00,N,2024-01-15,2026-12-20
+1001,C001,Ada Lovelace,ada.lovelace@example.com,India,ACTIVE,2024-01-15,1000.50,Y,2026-12-21,9999-12-31
+1002,C002,Alan Turing,alan.turing@example.com,United States,ACTIVE,2024-02-01,2500.00,Y,2024-02-01,9999-12-31

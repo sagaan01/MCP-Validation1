@@ -1,0 +1,4 @@
+change_id,customer_id,operation,credit_limit,change_ts
+1,C001,U,1000.50,2026-12-21 10:00:00
+2,C006,I,1200.75,2026-12-21 11:00:00
+3,C004,D,,2026-12-21 12:00:00
