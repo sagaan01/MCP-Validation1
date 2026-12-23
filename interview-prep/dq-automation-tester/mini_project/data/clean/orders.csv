@@ -1,0 +1,4 @@
+order_id,customer_id,order_ts,status,amount,currency,payload_json
+O-1001,C-01,2026-03-13T15:00:00Z,PAID,25.50,USD,"{""items"":[{""sku"":""SKU-10"",""qty"":1}]}"
+O-1002,C-02,2026-03-14T03:30:00Z,PAID,40.00,USD,"{""items"":[{""sku"":""SKU-22"",""qty"":2}]}"
+O-1003,C-01,2026-03-13T18:10:00Z,SHIPPED,10.00,USD,"{""items"":[{""sku"":""SKU-10"",""qty"":1}]}"

@@ -1,0 +1,26 @@
+{
+  "business_timezone": "America/New_York",
+  "allowed_order_status": ["NEW", "PAID", "SHIPPED", "CANCELLED"],
+  "allowed_currency": ["USD"],
+  "allowed_payment_method": ["CARD", "WALLET"],
+  "revenue_statuses": ["PAID", "SHIPPED"],
+  "freshness_hours": 24,
+  "required_order_columns": [
+    "order_id",
+    "customer_id",
+    "order_ts",
+    "status",
+    "amount",
+    "currency",
+    "payload_json"
+  ],
+  "required_payment_columns": [
+    "payment_id",
+    "order_id",
+    "paid_ts",
+    "amount",
+    "currency",
+    "method"
+  ],
+  "anomaly_ratio": 0.50
+}
