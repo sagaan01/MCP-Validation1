@@ -1,0 +1,8 @@
+customer_sk,customer_id,full_name,email,country_name,status,signup_date,credit_limit,is_current,effective_start,effective_end,load_ts,source_system
+1001,C001,Ada Lovelace,ada.lovelace@example.com,India,ACTIVE,2024-01-15,1000.50,Y,2024-01-15,9999-12-31,2026-12-22 03:00:00,CRM
+1002,C002,Alan Turing,alan.turing@example.com,United States,,2024-02-01,2500.00,Y,2024-02-01,9999-12-31,2026-12-22 03:00:00,CRM
+1003,C003,Grace Hopper,Grace.Hopper@Example.com,United Kingdom,ACTIVE,2024-03-10,1800.00,Y,2024-03-10,9999-12-31,2026-12-22 03:00:00,CRM
+1004,C001,Ada Lovelace,ada.lovelace@example.com,India,ACTIVE,2024-01-15,1000.50,Y,2024-01-15,9999-12-31,2026-12-22 03:00:00,CRM
+1005,C005,Margaret Hamilton,margaret.hamilton@example.com,United States,INACTIVE,2024-05-05,0.00,Y,2024-05-05,9999-12-31,2026-12-22 03:00:00,CRM
+1006,C006,Dorothy Vaughan,dorothy.vaughan@example.com,United States,ACTIVE,2024-06-18,1200.75,Y,2024-06-18,9999-12-31,2026-12-22 03:00:00,CRM
+1007,C007,Unexpected Row,unexpected.row@example.com,India,ACTIVE,2024-07-01,10.00,Y,2024-07-01,9999-12-31,2026-12-22 03:00:00,CRM

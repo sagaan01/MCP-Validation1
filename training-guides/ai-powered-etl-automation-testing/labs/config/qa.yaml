@@ -1,0 +1,14 @@
+environment: QA
+source_system: CRM
+paths:
+  source_customer: data/source_customer.csv
+  country_lookup: data/country_lookup.csv
+  target_dim_customer: data/target_dim_customer.csv
+  source_account: data/source_account.csv
+  target_fact_account: data/target_fact_account.csv
+rules:
+  default_status: ACTIVE
+  email_case: lower
+  current_flag: Y
+  open_end_date: "9999-12-31"
+fail_on_break: true

@@ -1,0 +1,7 @@
+customer_id,first_name,last_name,email,country_code,status,signup_date,credit_limit,updated_at
+C001,Ada,Lovelace,Ada.Lovelace@Example.com,IN,ACTIVE,2024-01-15,1000.50,2026-12-20 01:10:00
+C002,Alan,Turing,alan.turing@example.com,US,,2024-02-01,2500.00,2026-12-20 01:11:00
+C003,Grace,Hopper,Grace.Hopper@Example.com,UK,ACTIVE,2024-03-10,1800.00,2026-12-20 01:12:00
+C004,Katherine,Johnson,katherine.johnson@example.com,US,ACTIVE,2024-04-20,900.25,2026-12-20 01:13:00
+C005,Margaret,Hamilton,margaret.hamilton@example.com,IN,INACTIVE,2024-05-05,0.00,2026-12-20 01:14:00
+C006,Dorothy,Vaughan,dorothy.vaughan@example.com,US,ACTIVE,2024-06-18,1200.75,2026-12-21 02:00:00
