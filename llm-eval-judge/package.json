@@ -1,0 +1,19 @@
+{
+  "name": "llm-eval-judge",
+  "private": true,
+  "type": "module",
+  "description": "Judge that scores LLM answers against a fixed rubric and returns a pass/fail scorecard.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.8",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
