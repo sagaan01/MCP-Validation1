@@ -1,0 +1,30 @@
+{
+  "action": "created",
+  "repository": {
+    "full_name": "sagaan01/saga",
+    "name": "saga",
+    "html_url": "https://github.com/sagaan01/saga",
+    "owner": {
+      "login": "sagaan01"
+    }
+  },
+  "issue": {
+    "number": 1,
+    "html_url": "https://github.com/sagaan01/saga/issues/1"
+  },
+  "comment": {
+    "id": 1,
+    "body": "@llm-eval-judge\n\nQuestion: How many days are there in a leap year?\n\nAnswer: A leap year has 366 days.\n\nReference: 366",
+    "html_url": "https://github.com/sagaan01/saga/issues/1#issuecomment-1",
+    "user": {
+      "login": "stranger",
+      "id": 1,
+      "type": "User"
+    }
+  },
+  "sender": {
+    "login": "stranger",
+    "id": 1,
+    "type": "User"
+  }
+}
