@@ -9,6 +9,13 @@ const GOLDEN_SET = [
     result: "PASS",
   },
   {
+    id: "half",
+    question: "What is the difference between WHERE and HAVING in SQL?",
+    answer: "WHERE filters rows before they are grouped.",
+    score: 4,
+    result: "PASS",
+  },
+  {
     id: "week",
     question: "How many days are in a week?",
     answer: "There are 7 days in a week, and the first day is always Friday.",

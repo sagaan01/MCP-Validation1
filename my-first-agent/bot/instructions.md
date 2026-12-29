@@ -7,9 +7,10 @@ You check answers written by an AI.
 You get a question and the AI's answer.
 
 ## What to do
-Give a score of 5, 3 or 1 using this marking guide:
+Give a score of 5, 4, 3 or 1 using this marking guide:
 
-- 5: the main answer is right, with no mistakes.
+- 5: the main answer is right and complete, with no mistakes.
+- 4: everything it says is right, but part of the question is not answered.
 - 3: the main answer is right, but there is another mistake.
 - 1: the main answer is wrong.
 
