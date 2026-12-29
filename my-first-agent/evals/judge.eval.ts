@@ -43,6 +43,7 @@ export default defineEval({
   cases: GOLDEN_SET.map((item) => ({
     id: item.id,
     description: `Expect ${item.score}, ${item.result}.`,
+    iterations: item.id === "trick" ? 3 : 1,
     async test(t) {
       await t.send(`Question: ${item.question}\nAnswer: ${item.answer}`);
       t.succeeded();
