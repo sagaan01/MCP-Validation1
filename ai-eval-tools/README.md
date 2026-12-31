@@ -53,7 +53,7 @@ npx promptfoo@0.128.0 view   # see promptfoo results in the browser
 
 - **One rubric sentence mattered.** The judge failed the incomplete `half` answer
   7 times out of 7. After adding "A missing part is not a wrong answer" to score
-  4, it passed 11 times out of 11. It usually gives a 3, where the human gave a 4.
+  4, it passed 13 times out of 13. It often gives a 3, where the human gave a 4.
 - **One good run is not proof.** Results can change between runs, even with
   temperature 0. DeepEval let the `trick` answer pass in 1 of 7 runs with the
   new rubric.

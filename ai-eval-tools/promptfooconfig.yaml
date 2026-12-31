@@ -25,17 +25,11 @@ defaultTest:
     rubric: file://rubric.txt
   assert:
     - type: javascript
-      metric: same score as human
-      weight: 0 # shown in the report, but does not fail the case
-      value: |
-        const got = (typeof output === 'string' ? JSON.parse(output) : output).score;
-        const want = Number(context.vars.score);
-        return { pass: got === want, score: got === want ? 1 : 0, reason: `judge gave ${got}, human gave ${want}` };
-    - type: javascript
       metric: same PASS or FAIL
       value: |
-        const got = (typeof output === 'string' ? JSON.parse(output) : output).score >= 3 ? 'PASS' : 'FAIL';
-        const want = context.vars.result;
-        return { pass: got === want, score: got === want ? 1 : 0, reason: `judge result ${got}, human result ${want}` };
+        const score = (typeof output === 'string' ? JSON.parse(output) : output).score;
+        const got = score >= 3 ? 'PASS' : 'FAIL';
+        const { score: humanScore, result: want } = context.vars;
+        return { pass: got === want, score: got === want ? 1 : 0, reason: `judge ${score} ${got}, human ${humanScore} ${want}` };
 
 tests: file://golden_set.csv
