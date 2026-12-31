@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Does our judge agree with the human?
+
+prompts:
+  - file://judge_prompt.txt
+
+providers:
+  - id: ollama:chat:qwen2.5:7b
+    label: bigger model (7b)
+    config: &settings
+      temperature: 0
+      num_predict: 200
+      format:
+        type: object
+        properties:
+          reason: { type: string }
+          score: { type: integer, enum: [5, 4, 3, 1] }
+        required: [reason, score]
+  - id: ollama:chat:qwen2.5:3b
+    label: smaller model (3b)
+    config: *settings
+
+defaultTest:
+  vars:
+    rubric: file://rubric.txt
+  assert:
+    - type: javascript
+      metric: same PASS or FAIL
+      value: |
+        const score = (typeof output === 'string' ? JSON.parse(output) : output).score;
+        const got = score >= 3 ? 'PASS' : 'FAIL';
+        const { score: humanScore, result: want } = context.vars;
+        return { pass: got === want, score: got === want ? 1 : 0, reason: `judge ${score} ${got}, human ${humanScore} ${want}` };
+
+tests: file://golden_set.csv

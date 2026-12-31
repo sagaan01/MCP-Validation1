@@ -22,6 +22,13 @@ no Python app dependency manifest.
 - Playground: `npx --yes "@grok/agent-sdk@0.6.0" dev --dir marketplace-flip-coach`
   (requires Cursor login / `CURSOR_API_KEY` for model turns)
 
+### ai-eval-tools
+- Path: `ai-eval-tools/` (promptfoo, DeepEval and RAGAS practice project)
+- Set up and run: see `ai-eval-tools/README.md`. Needs a running Ollama server
+  (`ollama serve`) with `qwen2.5:7b`; no API key.
+- If `ollama pull` fails with "redirect target not allowed", download the
+  manifest and blobs from `registry.ollama.ai` with `curl` instead.
+
 ### Toolchain
 - Python 3.12 is preinstalled. `pip` works directly (not PEP 668 externally-managed).
 - Node.js 22+ is required for `marketplace-flip-coach`.

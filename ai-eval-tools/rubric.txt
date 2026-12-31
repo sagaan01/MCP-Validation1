@@ -1,0 +1,4 @@
+5: the main answer is right and complete, with no mistakes.
+4: everything it says is right, but part of the question is not answered. A missing part is not a wrong answer.
+3: the main answer is right, but there is another mistake.
+1: the main answer is wrong.
