@@ -1,0 +1,29 @@
+[
+  {
+    "id": "grounded",
+    "question": "When must the nightly trade load finish?",
+    "documents": ["The nightly trade load must finish by 5 AM Eastern. A failed load is retried twice."],
+    "answer": "The nightly trade load must finish by 5 AM Eastern.",
+    "correct_answer": "The nightly trade load must finish by 5 AM Eastern.",
+    "faithfulness": "PASS",
+    "context_recall": "PASS"
+  },
+  {
+    "id": "made_up_fact",
+    "question": "When must the nightly trade load finish?",
+    "documents": ["The nightly trade load must finish by 5 AM Eastern. A failed load is retried twice."],
+    "answer": "The nightly trade load must finish by 5 AM Eastern. The team pays a $10,000 fine when it is late.",
+    "correct_answer": "The nightly trade load must finish by 5 AM Eastern.",
+    "faithfulness": "FAIL",
+    "context_recall": "PASS"
+  },
+  {
+    "id": "wrong_document",
+    "question": "When must the nightly trade load finish?",
+    "documents": ["The office cafeteria opens at 8 AM and closes at 3 PM."],
+    "answer": "The nightly trade load must finish by 5 AM Eastern.",
+    "correct_answer": "The nightly trade load must finish by 5 AM Eastern.",
+    "faithfulness": "FAIL",
+    "context_recall": "FAIL"
+  }
+]
